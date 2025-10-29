@@ -1,2 +1,2 @@
 # program4
-lab session
+lab session demonstrating program4
